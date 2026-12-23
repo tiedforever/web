@@ -45,3 +45,7 @@ next-env.d.ts
 
 # clerk configuration (can include secrets)
 /.clerk/
+
+# Obsidian local vault settings and trash
+docs/.obsidian/
+docs/.trash/
